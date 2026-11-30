@@ -2,9 +2,9 @@
 
 [![CI](https://github.com/estefersonsampaio/supply-chain-lakehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/estefersonsampaio/supply-chain-lakehouse/actions/workflows/ci.yml)
 
-> **ES:** Pipeline de datos de supply chain (MRP de un proveedor de autopartes) en Databricks: ingesta incremental, capas bronze/silver/gold, modelado con dbt, tests de calidad de datos y orquestación como código. Proyecto de portfolio con datos simulados. **En construcción.**
+> **ES:** Pipeline de datos de supply chain (MRP de un proveedor de autopartes) en Databricks: ingesta incremental, capas bronze/silver/gold, modelado con dbt, tests de calidad de datos y orquestación como código. Proyecto de portfolio con datos simulados. **Primera versión completa.**
 
-**Status: work in progress.** This README will grow with the project.
+**Status: first version complete.** Every item on the [roadmap](#roadmap) is done; the next steps are listed at the end of this README.
 
 ## What this is
 
